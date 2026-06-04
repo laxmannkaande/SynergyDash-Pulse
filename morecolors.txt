@@ -1,0 +1,107 @@
+"GLOBAL_UI": {
+    "app_background": "#0B111E",       # Deep Obsidian Canvas
+    "sidebar_background": "#070A12",   # Dark Vacuum Sidebar
+    "text_main": "#F9FAFB",            # Crisp Pure Gray Text
+    "title_accent": "#06B6D4",         # Electric Cyan Accent
+    "global_border": "#1F2937",        # Muted Charcoal Border
+    "button_bg": "#3B82F6",            # Tech Blue Action Button
+    "button_hover": "#60A5FA",         # Vibrant Light Blue Hover
+},
+
+"GLOBAL_UI": {
+    "app_background": "#0F172A",       # Slate Neutral Canvas
+    "sidebar_background": "#020617",   # Deep Midnight Sidebar
+    "text_main": "#F1F5F9",            # Clean Off-White Text
+    "title_accent": "#38BDF8",         # Soft Sky Blue Accent
+    "global_border": "#334155",        # Slate Gray Border
+    "button_bg": "#2563EB",            # Trust Royal Blue Button
+    "button_hover": "#3B82F6",         # High-Contrast Blue Hover
+},
+
+"GLOBAL_UI": {
+    "app_background": "#18181B",       # Matte Charcoal Canvas
+    "sidebar_background": "#09090B",   # Pitch Black Sidebar
+    "text_main": "#FAFAFA",            # Pure White Text
+    "title_accent": "#10B981",         # Mint Green Accent
+    "global_border": "#27272A",        # Dark Zinc Border
+    "button_bg": "#10B981",            # Mint Action Button
+    "button_hover": "#34D399",         # Bright Mint Hover
+},
+
+
+
+
+
+original 
+"GLOBAL_UI": {
+        "app_background": "#0B1C36",      # Deep Navy Canvas
+        "sidebar_background": "#071224",  # Dark Void Sidebar
+        "text_main": "#F3F4F6",            # Crisp Platinum Text
+        "title_accent": "#D4AF37",         # Luxury Burnished Gold
+        "global_border": "#233A5E",        # Subdued Slate Border
+        "button_bg": "#D4AF37",            # Interactive Gold Accent
+        "button_hover": "#E5C158",         # Vibrant Light Gold Hover
+    },
+
+
+
+zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+
+
+# -----------------------------------------------------------------------------
+# INSIGHTBOX SYSTEM DESIGN TOKENS & WHITE-LABEL THEME CONFIGURATION
+# -----------------------------------------------------------------------------
+
+
+
+
+THEME = {
+   "GLOBAL_UI": {
+    "app_background": "#18181B",       # Matte Charcoal Canvas
+    "sidebar_background": "#09090B",   # Pitch Black Sidebar
+    "text_main": "#FAFAFA",            # Pure White Text
+    "title_accent": "#10B981",         # Mint Green Accent
+    "global_border": "#27272A",        # Dark Zinc Border
+    "button_bg": "#10B981",            # Mint Action Button
+    "button_hover": "#34D399",         # Bright Mint Hover
+},
+    
+    "BLUEPRINTS": {
+        "Sales": {
+            "title_color": "#D4AF37",      # Burnished Gold Accent
+            "briefing_border": "#D4AF37",
+            "widgets": {
+                "kpi_1": {"bg": "#112544", "text": "#F3F4F6", "accent": "#D4AF37", "border": "#233A5E"}, 
+                "kpi_2": {"bg": "#142A4E", "text": "#F3F4F6", "accent": "#F5A623", "border": "#2D4B7C"}, 
+                "kpi_3": {"bg": "#183059", "text": "#F3F4F6", "accent": "#F8E71C", "border": "#365D9B"}, 
+                "chart_1": {"palette": ["#D4AF37"]},                                                     
+                "chart_2": {"palette": ["#F5A623"]},                                                     
+                "chart_3": {"palette": ["#D4AF37", "#112544", "#233A5E"]}                                
+            }
+        },
+        "Marketing": {
+            "title_color": "#00B4D8",      # Vibrant Electric Teal Accent
+            "briefing_border": "#00B4D8",
+            "widgets": {
+                "kpi_1": {"bg": "#0A2533", "text": "#F3F4F6", "accent": "#00B4D8", "border": "#0077B6"}, 
+                "kpi_2": {"bg": "#0D2F40", "text": "#F3F4F6", "accent": "#90E0EF", "border": "#0096C7"}, 
+                "kpi_3": {"bg": "#113A4F", "text": "#F3F4F6", "accent": "#48CAE4", "border": "#03045E"}, 
+                "chart_1": {"palette": ["#00B4D8"]},                                                     
+                "chart_2": {"palette": ["#90E0EF"]},                                                     
+                "chart_3": {"palette": ["#48CAE4"]}                                                     
+            }
+        },
+        "HR": {
+            "title_color": "#A370F7",      # Corporate Amethyst Purple Accent
+            "briefing_border": "#A370F7",
+            "widgets": {
+                "kpi_1": {"bg": "#1C1434", "text": "#F3F4F6", "accent": "#A370F7", "border": "#34235C"}, 
+                "kpi_2": {"bg": "#231942", "text": "#F3F4F6", "accent": "#E0B1CB", "border": "#5C3D8A"}, 
+                "kpi_3": {"bg": "#2F1E54", "text": "#F3F4F6", "accent": "#BE95C4", "border": "#6F4E9E"}, 
+                "chart_1": {"palette": ["#A370F7"]},                                                     
+                "chart_2": {"palette": ["#A370F7", "#231942", "#5C3D8A", "#BE95C4"]},                   
+                "chart_3": {"palette": ["#E0B1CB"]}                                                     
+            }
+        }
+    }
+}
